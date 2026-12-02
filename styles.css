@@ -1,3 +1,4 @@
+@charset "UTF-8";
 /*
  * Thème « Nocturne » : fond vert anglais très profond, halos violets,
  * photos en fond d'écran voilées, cartes en verre dépoli, animations douces.
@@ -154,7 +155,7 @@ small { font-weight: 400; color: var(--muted); }
 .marquee { position: relative; z-index: 2; margin: 80px calc(-1 * clamp(16px, 5vw, 64px)) 0; padding: 22px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); overflow: hidden; background: rgba(3, 19, 12, .5); }
 .marquee-track { display: flex; width: max-content; animation: marquee 40s linear infinite; }
 .marquee span { font-family: var(--display); font-style: italic; font-size: clamp(1.2rem, 2.2vw, 1.7rem); color: rgba(242, 246, 243, .7); padding: 0 28px; white-space: nowrap; }
-.marquee span::after { content: "✦"; font-style: normal; color: var(--violet-2); margin-left: 56px; font-size: .8em; }
+.marquee span::after { content: "\2726"; font-style: normal; color: var(--violet-2); margin-left: 56px; font-size: .8em; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 
 /* ---------- Sections ---------- */
@@ -182,7 +183,7 @@ small { font-weight: 400; color: var(--muted); }
 .cat-pitch { color: #cad9d0; margin: 0 0 22px; font-size: 1.05rem; max-width: 46ch; }
 .cat-list { list-style: none; padding: 0; margin: 0 0 30px; display: grid; gap: 10px; }
 .cat-list li { padding-left: 30px; position: relative; font-weight: 500; }
-.cat-list li::before { content: "✓"; position: absolute; left: 0; top: 2px; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font-size: .7rem; font-weight: 800; }
+.cat-list li::before { content: "\2713"; position: absolute; left: 0; top: 2px; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font-size: .7rem; font-weight: 800; }
 .cat-web .cat-list li::before { background: rgba(124, 77, 219, .35); color: #e0d4ff; }
 .cat-son .cat-list li::before { background: rgba(17, 128, 79, .4); color: var(--mint); }
 .cat-actions { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; }
@@ -225,7 +226,7 @@ small { font-weight: 400; color: var(--muted); }
 .pack-tagline { color: var(--muted); margin: 0 0 18px; font-size: .95rem; }
 .pack ul { list-style: none; padding: 18px 0 0; margin: 0 0 28px; border-top: 1px solid var(--line); display: grid; gap: 10px; flex: 1; font-size: .94rem; }
 .pack li { padding-left: 24px; position: relative; }
-.pack li::before { content: "✓"; position: absolute; left: 0; color: var(--mint); font-weight: 800; }
+.pack li::before { content: "\2713"; position: absolute; left: 0; color: var(--mint); font-weight: 800; }
 /* Formule mise en avant : bordure en dégradé animé */
 .pack-popular {
   border: 1.5px solid transparent;
@@ -308,7 +309,7 @@ legend { font-weight: 700; margin-bottom: 8px; padding: 0; font-size: .92rem; }
 .pack-preview p { margin: 0; }
 .pack-preview .preview-title { margin-bottom: 8px; }
 .pack-preview ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
-.pack-preview li::before { content: "✓ "; color: var(--mint); font-weight: 800; }
+.pack-preview li::before { content: "\2713  "; color: var(--mint); font-weight: 800; }
 #options-picker { display: grid; gap: 8px; }
 .option-choice { flex-direction: row; align-items: center; gap: 10px; font-weight: 500; cursor: pointer; }
 .option-choice input { width: 18px; height: 18px; accent-color: var(--violet); margin: 0; }
