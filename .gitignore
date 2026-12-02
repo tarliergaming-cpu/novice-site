@@ -1,0 +1,32 @@
+# Système (macOS, Windows)
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Réglages locaux de Claude Code (propres à cette machine)
+.claude/
+
+# Captures d'écran de test (aperçus du site, pas le site lui-même)
+captures-*/
+
+# Secrets et configuration locale (pour plus tard, quand il y aura un serveur)
+.env
+.env.*
+!.env.example
+
+# Dépendances et builds (si un outillage Node est ajouté)
+node_modules/
+dist/
+build/
+.cache/
+
+# Journaux
+*.log
+npm-debug.log*

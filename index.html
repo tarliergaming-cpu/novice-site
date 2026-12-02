@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lucas Tarlier · Création de sites & Régie stream · Lille</title>
+  <meta name="description" content="Lucas Tarlier crée des sites internet qui donnent envie et gère la régie son de vos streams, à domicile. Devis gratuit, réservation en ligne." />
+  <meta name="theme-color" content="#03130c" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,400;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Le numéro de version force les navigateurs à recharger le style après une modification -->
+  <link rel="stylesheet" href="styles.css?v=6" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="nav">
+    <a href="#accueil" class="logo"><span class="logo-mark">LT</span><span>Lucas Tarlier</span></a>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#formules">Formules</a>
+      <a href="#international">International</a>
+      <a href="#reserver">Réserver</a>
+      <a href="#journal">Journal</a>
+      <a href="#espace" class="btn btn-small" id="nav-account">Mon espace</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Accueil : deux photos en fond, fondues l'une dans l'autre -->
+    <section id="accueil" class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-photo hero-photo-left" style="background-image:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1600&q=70&auto=format&fit=crop')"></div>
+        <div class="hero-photo hero-photo-right" style="background-image:url('https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=1600&q=70&auto=format&fit=crop')"></div>
+        <div class="glow glow-violet"></div>
+        <div class="glow glow-green"></div>
+      </div>
+
+      <div class="hero-inner">
+        <div class="hero-text reveal">
+          <p class="eyebrow"><span class="pulse"></span> Développeur web · Ingénieur son · Lille</p>
+          <h1>Un site qui <em>vous ressemble</em>.<br />Un son qui <em>fait la différence</em>.</h1>
+          <p class="lead">Je crée des sites internet qui donnent envie d'agir et je gère la régie son de vos streams, directement chez vous. Un seul interlocuteur, du premier rendez-vous jusqu'au direct.</p>
+          <div class="hero-cta">
+            <a href="#reserver" class="btn btn-glow" data-preset="devis">Demander mon devis gratuit</a>
+            <a href="#reserver" class="btn btn-glass" data-preset="regie">Réserver une régie</a>
+          </div>
+          <ul class="trust">
+            <li>✦ Devis gratuit et détaillé</li>
+            <li>✦ Régie à domicile</li>
+            <li>✦ Réservation en ligne</li>
+          </ul>
+        </div>
+
+        <aside class="hero-card glass reveal" style="--delay:.15s">
+          <div class="monogram" aria-hidden="true">LT</div>
+          <h2>Lucas Tarlier</h2>
+          <p class="role">Développeur web & ingénieur son</p>
+          <p class="status"><span class="pulse"></span> Disponible pour de nouveaux projets</p>
+          <ul class="hero-card-list">
+            <li><span>Formation</span>BTS technico-commercial</li>
+            <li><span>Atout</span>L'écoute d'un commercial</li>
+            <li><span>Méthode</span>La rigueur d'un chauffeur poids lourd</li>
+          </ul>
+          <a href="#journal" class="link-arrow">Découvrir mon parcours →</a>
+        </aside>
+      </div>
+
+      <!-- Bandeau défilant de mots-clés -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Sites vitrines</span><span>Portfolios</span><span>Sites de créateurs</span><span>Boutiques en ligne</span><span>Réservation en ligne</span><span>Régie son</span><span>Mixage en direct</span><span>Twitch</span><span>YouTube</span><span>Kick</span>
+          <span>Sites vitrines</span><span>Portfolios</span><span>Sites de créateurs</span><span>Boutiques en ligne</span><span>Réservation en ligne</span><span>Régie son</span><span>Mixage en direct</span><span>Twitch</span><span>YouTube</span><span>Kick</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services : chaque carte a sa photo en fond -->
+    <section id="services" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Services</p>
+        <h2>Deux expertises, <em>un seul interlocuteur</em>.</h2>
+        <p class="section-intro">Choisissez votre service, puis réservez votre créneau dans le calendrier.</p>
+      </div>
+
+      <div class="categories">
+        <article class="category cat-web reveal">
+          <div class="category-bg" style="background-image:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&q=70&auto=format&fit=crop')" aria-hidden="true"></div>
+          <div class="category-content">
+            <span class="cat-num">01</span>
+            <div class="cat-icon" aria-hidden="true">&lt;/&gt;</div>
+            <h3>Création de site internet</h3>
+            <p class="cat-pitch">Un site rapide, élégant et pensé pour convertir vos visiteurs en clients : vitrine, portfolio, site de créateur, réservation en ligne…</p>
+            <ul class="cat-list">
+              <li>Rendez-vous de 30 min pour comprendre votre projet</li>
+              <li>Devis détaillé et gratuit</li>
+              <li>Création, mise en ligne et suivi</li>
+            </ul>
+            <div class="cat-actions">
+              <a href="#reserver" class="btn btn-glow" data-preset="devis">Réserver un rendez-vous devis →</a>
+              <a href="#formules" class="link-arrow">Voir les formules selon votre budget</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="category cat-son reveal" style="--delay:.12s">
+          <div class="category-bg" style="background-image:url('https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=1200&q=70&auto=format&fit=crop')" aria-hidden="true"></div>
+          <div class="category-content">
+            <span class="cat-num">02</span>
+            <div class="cat-icon" aria-hidden="true">♫</div>
+            <h3>Gestion de régie pour stream</h3>
+            <p class="cat-pitch">Je viens chez vous et je gère le son de votre live. Vous restez concentré sur votre communauté, je m'occupe du reste.</p>
+            <ul class="cat-list">
+              <li>Installation et réglages sur place</li>
+              <li>Mixage en direct : voix, musique, alertes</li>
+              <li>Twitch, YouTube, Kick, TikTok…</li>
+            </ul>
+            <div class="cat-actions">
+              <a href="#reserver" class="btn btn-green" data-preset="regie">Réserver une régie à domicile →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Méthode -->
+    <section class="section section-tight">
+      <div class="section-head reveal">
+        <p class="eyebrow">Méthode</p>
+        <h2>Comment ça <em>se passe</em> ?</h2>
+      </div>
+      <ol class="steps">
+        <li class="step glass reveal"><span class="step-num">01</span><h3>On se parle</h3><p>30 minutes en visio ou par téléphone pour comprendre votre projet et vos objectifs.</p></li>
+        <li class="step glass reveal" style="--delay:.08s"><span class="step-num">02</span><h3>Devis clair</h3><p>Vous recevez un devis détaillé et gratuit. Pas de jargon, pas de surprise.</p></li>
+        <li class="step glass reveal" style="--delay:.16s"><span class="step-num">03</span><h3>Création</h3><p>Je conçois votre site et vous validez chaque étape importante.</p></li>
+        <li class="step glass reveal" style="--delay:.24s"><span class="step-num">04</span><h3>Mise en ligne</h3><p>Votre site est en ligne, et je reste disponible pour le suivi.</p></li>
+      </ol>
+    </section>
+
+    <!-- International : carte du monde + heures locales -->
+    <section id="international" class="section world">
+      <div class="section-head reveal">
+        <p class="eyebrow">International</p>
+        <h2>Votre site, <em>où que vous soyez</em>.</h2>
+        <p class="section-intro">La création de site se fait entièrement à distance : j'accompagne des clients en France comme à l'international, et j'adapte mes rendez-vous à votre fuseau horaire. La régie stream, elle, se fait sur place.</p>
+      </div>
+      <div class="world-card glass reveal">
+        <div class="world-map" id="world-map" role="img" aria-label="Carte du monde reliant Lille à plusieurs grandes villes et leurs fuseaux horaires"></div>
+        <div class="clocks" id="world-clocks"><!-- rempli par app.js --></div>
+      </div>
+    </section>
+
+    <!-- Formules site internet selon le budget -->
+    <section id="formules" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Création de site internet</p>
+        <h2>Quel site pour <em>quel budget</em> ?</h2>
+        <p class="section-intro">Chaque formule est une base : on l'adapte ensemble pendant le rendez-vous devis. Vous pouvez aussi ajouter des options à la carte.</p>
+      </div>
+      <div class="packs reveal" id="packs-showcase"><!-- rempli par app.js --></div>
+      <div class="options-showcase glass reveal">
+        <h3>Options à la carte</h3>
+        <ul id="options-showcase"><!-- rempli par app.js --></ul>
+      </div>
+    </section>
+
+    <!-- Réservation : calendrier XXL -->
+    <section id="reserver" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Réservation</p>
+        <h2>Réservez votre <em>créneau</em>.</h2>
+        <p class="section-intro">Choisissez votre service, puis un jour dans le calendrier. Un compte est nécessaire pour réserver ; il se crée en 30 secondes.</p>
+      </div>
+
+      <div class="booking-layout">
+        <div class="calendar-card glass reveal">
+          <div class="type-switch" role="radiogroup" aria-label="Service à réserver">
+            <label class="switch-opt">
+              <input type="radio" name="type" value="devis" checked />
+              <span>&lt;/&gt; Création de site</span>
+            </label>
+            <label class="switch-opt">
+              <input type="radio" name="type" value="regie" />
+              <span>♫ Régie stream</span>
+            </label>
+          </div>
+
+          <div class="cal-head">
+            <button type="button" class="cal-nav" id="cal-prev" aria-label="Mois précédent">‹</button>
+            <h3 id="cal-title"></h3>
+            <button type="button" class="cal-nav" id="cal-next" aria-label="Mois suivant">›</button>
+          </div>
+          <div class="cal-weekdays" aria-hidden="true">
+            <span>Lun</span><span>Mar</span><span>Mer</span><span>Jeu</span><span>Ven</span><span>Sam</span><span>Dim</span>
+          </div>
+          <div class="cal-grid" id="cal-grid"></div>
+          <div class="cal-legend">
+            <span><i class="dot dot-free"></i> Disponible</span>
+            <span><i class="dot dot-full"></i> Complet</span>
+            <span><i class="dot dot-closed"></i> Fermé</span>
+          </div>
+        </div>
+
+        <div class="booking-side reveal" style="--delay:.1s">
+          <div class="glass panel day-summary">
+            <p class="label">Jour choisi</p>
+            <p id="selected-day" class="selected-day">Aucun jour sélectionné</p>
+            <p class="label">Heure de début <small class="tz-note">(heure de Lille)</small></p>
+            <div class="slots" id="slots"><p class="muted">Sélectionnez un jour dans le calendrier.</p></div>
+          </div>
+
+          <div id="booking-locked" class="glass panel notice">
+            <p>Pour envoyer votre demande, connectez-vous ou créez un compte. Votre choix de date est conservé.</p>
+            <a href="#espace" class="btn btn-glow btn-wide">Se connecter / S'inscrire</a>
+          </div>
+
+          <form id="booking-form" class="glass panel booking hidden" novalidate>
+            <div class="fields" data-for="devis">
+              <label>Type de site
+                <select name="siteType">
+                  <option>Site vitrine</option>
+                  <option>Portfolio / site personnel</option>
+                  <option>Site pour streamer / créateur</option>
+                  <option>Site avec réservation</option>
+                  <option>Boutique en ligne</option>
+                  <option>Autre</option>
+                </select>
+              </label>
+              <fieldset class="pack-picker">
+                <legend>Votre budget</legend>
+                <div id="pack-picker"><!-- rempli par app.js --></div>
+              </fieldset>
+              <div class="pack-preview" id="pack-preview" aria-live="polite"></div>
+              <fieldset class="options-picker">
+                <legend>Options souhaitées <small>(facultatif)</small></legend>
+                <div id="options-picker"><!-- rempli par app.js --></div>
+              </fieldset>
+              <label>Rendez-vous
+                <select name="meeting">
+                  <option>Visio</option>
+                  <option>Téléphone</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="fields hidden" data-for="regie">
+              <label>Plateforme
+                <select name="platform">
+                  <option>Twitch</option>
+                  <option>YouTube</option>
+                  <option>Kick</option>
+                  <option>TikTok Live</option>
+                  <option>Autre</option>
+                </select>
+              </label>
+              <label>Durée du live
+                <select name="duration">
+                  <option value="2">2 h</option>
+                  <option value="3">3 h</option>
+                  <option value="4" selected>4 h</option>
+                  <option value="6">6 h</option>
+                  <option value="8">8 h</option>
+                </select>
+              </label>
+              <label>Adresse du lieu
+                <input type="text" name="address" placeholder="N°, rue, code postal, ville" />
+              </label>
+            </div>
+
+            <label>Décrivez votre projet
+              <textarea name="message" rows="3" placeholder="Votre besoin, vos idées, votre matériel actuel…"></textarea>
+            </label>
+
+            <p class="form-error" id="booking-error" role="alert"></p>
+            <button type="submit" class="btn btn-glow btn-wide">Envoyer ma demande</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journal : photo de la route en fond, CV par-dessus -->
+    <section id="journal" class="section journal">
+      <div class="journal-bg" style="background-image:url('https://images.unsplash.com/photo-1519003722824-194d4455a60c?w=1800&q=70&auto=format&fit=crop')" aria-hidden="true"></div>
+      <div class="journal-inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">Journal</p>
+          <h2>De la route au code <em>et au son</em>.</h2>
+          <p class="section-intro">Pour savoir qui vous avez en face de vous : mon parcours, puis mon carnet de bord.</p>
+        </div>
+
+        <div class="cv glass reveal">
+          <div class="cv-head">
+            <div class="monogram monogram-small" aria-hidden="true">LT</div>
+            <div>
+              <h3>Lucas Tarlier</h3>
+              <p class="muted">Développeur web & Ingénieur son · Né le 6 septembre 2000 à Lille (Nord)</p>
+            </div>
+          </div>
+
+          <div class="cv-cols">
+            <div>
+              <h4 class="cv-title">Expérience</h4>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-when">Aujourd'hui</span>
+                  <strong>Développeur web & Ingénieur son en régie</strong>
+                  <p>Création de sites internet. Gestion de la régie son de streamers, à domicile.</p>
+                </li>
+                <li>
+                  <span class="cv-when">2 à 3 ans</span>
+                  <strong>Chauffeur poids lourd</strong>
+                  <p>Rigueur, ponctualité, autonomie et sens des responsabilités.</p>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="cv-title">Formation</h4>
+              <ul class="cv-list">
+                <li>
+                  <span class="cv-when">Études supérieures</span>
+                  <strong>BTS Technico-commercial</strong>
+                  <p>La technique d'un produit et la relation client.</p>
+                </li>
+                <li>
+                  <span class="cv-when">Lycée</span>
+                  <strong>Bac pro Vente</strong>
+                  <p>Écouter, comprendre le besoin, proposer la bonne solution.</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="sub-title reveal">Carnet de bord</h3>
+        <div class="journal-grid reveal" id="journal-list"><!-- rempli par app.js --></div>
+      </div>
+    </section>
+
+    <!-- Appel à l'action final -->
+    <section class="cta-band reveal">
+      <h2>Votre projet mérite <em>mieux qu'un site ordinaire</em>.</h2>
+      <p>Réservez 30 minutes pour en parler. C'est gratuit et sans engagement.</p>
+      <a href="#reserver" class="btn btn-glow btn-large" data-preset="devis">Réserver mon rendez-vous</a>
+    </section>
+
+    <!-- Espace client -->
+    <section id="espace" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Espace client</p>
+        <h2>Mon <em>espace</em></h2>
+      </div>
+
+      <div id="auth" class="auth">
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-tab="login" role="tab">Connexion</button>
+          <button class="tab" data-tab="signup" role="tab">Inscription</button>
+        </div>
+        <form id="login-form" class="glass panel auth-form">
+          <label>E-mail <input type="email" name="email" required autocomplete="email" /></label>
+          <label>Mot de passe <input type="password" name="password" required autocomplete="current-password" /></label>
+          <p class="form-error" role="alert"></p>
+          <button class="btn btn-glow btn-wide">Se connecter</button>
+        </form>
+        <form id="signup-form" class="glass panel auth-form hidden">
+          <div class="row">
+            <label>Prénom <input name="firstName" required autocomplete="given-name" /></label>
+            <label>Nom <input name="lastName" required autocomplete="family-name" /></label>
+          </div>
+          <label>E-mail <input type="email" name="email" required autocomplete="email" /></label>
+          <label>Pays
+            <select name="country" id="country-select" required autocomplete="country"><!-- rempli par app.js --></select>
+          </label>
+          <label>Téléphone <input type="tel" name="phone" autocomplete="tel" /></label>
+          <label>Pseudo de streamer (facultatif) <input name="handle" /></label>
+          <label>Mot de passe (8 caractères min.) <input type="password" name="password" required minlength="8" autocomplete="new-password" /></label>
+          <p class="form-error" role="alert"></p>
+          <button class="btn btn-glow btn-wide">Créer mon compte</button>
+        </form>
+      </div>
+
+      <div id="dashboard" class="hidden">
+        <div class="dash-head">
+          <p>Bonjour <strong id="dash-name"></strong> 👋</p>
+          <button class="btn btn-glass btn-small" id="logout">Se déconnecter</button>
+        </div>
+        <h3>Mes réservations</h3>
+        <div id="my-bookings" class="bookings"></div>
+        <a href="#reserver" class="btn btn-glow">Nouvelle réservation</a>
+      </div>
+
+      <div id="admin" class="hidden">
+        <div class="dash-head">
+          <p><strong>Administration</strong> : toutes les demandes</p>
+          <button class="btn btn-glass btn-small" id="admin-logout">Quitter l'admin</button>
+        </div>
+        <div id="admin-bookings" class="bookings"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#accueil" class="logo"><span class="logo-mark">LT</span><span>Lucas Tarlier</span></a>
+    <p>© <span id="year"></span> · Création de sites & Régie stream · Lille</p>
+    <button class="link" id="admin-open">Espace Lucas</button>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js?v=6"></script>
+</body>
+</html>
